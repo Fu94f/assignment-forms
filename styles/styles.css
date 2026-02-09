@@ -1,0 +1,29 @@
+body{
+    background-color:#D1CCDC ;
+}
+
+main{   
+    width: 100%;
+    max-width: 1200px;
+    min-height: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.form{
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 600px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    border: 10px solid ;
+
+    background-color: #E5E8B6;
+
+}
